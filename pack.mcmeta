@@ -1,0 +1,55 @@
+{
+    "pack": {
+        "pack_format": 48,
+        "min_format": 48,
+        "max_format": 88,
+        "supported_formats": [48, 88],
+        "description": [
+            {
+                "text": "▣ FontThai By:",
+                "color": "#006ebc",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "obfuscated": false,
+                "strikethrough": false
+            },
+            {
+                "text": " @DM",
+                "color": "#afd7f6",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "obfuscated": false,
+                "strikethrough": false
+            },
+            {
+                "text": "\n▣ FontThai Model By:",
+                "color": "#006a7d",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "obfuscated": false,
+                "strikethrough": false
+            },
+            {
+                "text": " @Jilada Ritkhamrop",
+                "color": "#f97ab6",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "obfuscated": false,
+                "strikethrough": false
+            },
+            {
+                "text": "\nห้ามนำจำหน่ายหรือปล่อยอัพโหลดซ้ำ!! รีซอร์ซแพ็กนี้ทำเพื่อความสนุกเท่านั้น",
+                "color": "#ff202b",
+                "bold": false,
+                "italic": false,
+                "underlined": true,
+                "obfuscated": false,
+                "strikethrough": false
+            }
+        ]
+    }
+}
